@@ -10,32 +10,32 @@ My website: [dm0.de](https://dm0.de)
 
 ## Productivity
 
-- **[Doppeldecker](https://github.com/DanielMuellerIR/Doppeldecker)** is a dual-pane file manager for macOS and Linux. It copies and moves files locally and on remote servers, saves synchronization jobs and previews the planned changes. It can resume interrupted transfers and browse and extract ZIP and TAR archives.
-- **[fastra](https://github.com/DanielMuellerIR/fastra)** is a native macOS text editor with replacement previews, Git tools, 4D support and local Markdown editing. A Rust/GTK Linux app is in development and does not yet offer every Mac feature.
-- **[favenio](https://github.com/DanielMuellerIR/favenio)** searches files without building an index, including document text and nested archives. An optional setting recognizes text in screenshots embedded in PowerPoint files. It has desktop apps for macOS and Linux and a command-line interface. macOS also has Finder quick search.
-- **[stille_post](https://github.com/DanielMuellerIR/stille_post)** turns speech into text locally with Whisper on macOS and Linux. It includes a hotkey, dictation profiles, searchable history, optional text cleanup and result review. Physical-device acceptance on Linux is still pending.
-- **[tag_explosion](https://github.com/DanielMuellerIR/tag_explosion)** edits metadata in audio, images, video and e-books, individually or in batches. Desktop apps for macOS and Linux and the command-line tool also inspect electronic invoices without changing them.
-- **[md-clip](https://github.com/DanielMuellerIR/md-clip)** converts formatted clipboard text to Markdown. The command-line tool runs on macOS and Linux; macOS also has a Dock app.
+- **[Doppeldecker](https://github.com/DanielMuellerIR/Doppeldecker)** is a dual-pane file manager for macOS and Linux. It saves sync jobs for local folders and remote servers and shows which files it will copy, replace or delete. Paused local copies and certain remote downloads can resume after a restart. [Downloads](https://github.com/DanielMuellerIR/Doppeldecker/releases/latest)
+- **[fastra](https://github.com/DanielMuellerIR/fastra)** previews each change when you search and replace with wildcards or regular expressions. The macOS editor also supports Markdown and 4D projects and lets you review Git changes. [Downloads for macOS and Linux](https://github.com/DanielMuellerIR/fastra/releases/latest)
+- **[favenio](https://github.com/DanielMuellerIR/favenio)** searches file names and text on macOS and Linux without building an index, including inside documents and nested archives. Optional OCR reads scans and screenshots embedded in PowerPoint files. There are desktop apps and a command-line tool. On macOS, you can resume a paused Finder quick search in the same window.
+- **[stille_post](https://github.com/DanielMuellerIR/stille_post)** starts dictation with a keyboard shortcut and transcribes the recording locally with Whisper. The macOS and Linux apps offer dictation profiles, searchable history and optional text cleanup. An iPhone app in development can send recordings to a paired Mac for transcription.
+- **[tag_explosion](https://github.com/DanielMuellerIR/tag_explosion)** edits metadata in audio files, images, video and e-books, including in batches. On macOS and Linux, the desktop app and command-line tool also open electronic invoices and 4D Write Pro documents in read-only mode.
+- **[md-clip](https://github.com/DanielMuellerIR/md-clip)** converts formatted clipboard text to Markdown. The command-line tool also reads files and standard input on macOS and Linux. The Mac Dock app can preview the result.
 - **[jpegdrop](https://github.com/DanielMuellerIR/jpegdrop)** creates JPEG, PNG, AVIF or WebP copies without metadata. Drop images or folders onto its macOS Dock icon and choose a preset, size and output location.
 
 ## Audio and music
 
 - **[savage_modplayer](https://github.com/DanielMuellerIR/savage_modplayer)** plays MOD, S3M, XM and IT music with a replay engine written in Swift. There are desktop apps for macOS and Linux, an iPhone app, a Linux command-line player and an HTML5 MOD player. The desktop apps include note rain and exports.
 - **[vicious-sidplayer](https://github.com/DanielMuellerIR/vicious-sidplayer)** plays Commodore 64 SID music. The macOS, Linux and iPhone apps have library management, listening queues, and piano and register views. A Linux command-line player and an HTML5 player are also available.
-- **[mucke_baby](https://github.com/DanielMuellerIR/mucke_baby)** is a native internet radio app for macOS and Linux. Its seven visual themes react to the audio, and it can record streams and export individual songs.
-- **[baby_mucke](https://github.com/DanielMuellerIR/baby_mucke)** is the iPhone sibling of Mucke, Baby! It plays radio in the background, supports lock-screen controls and keeps a track history with Apple Music and Spotify lookup.
-- **[hoerbuchkloeppler](https://github.com/DanielMuellerIR/hoerbuchkloeppler)** combines audio files into `.m4b` audiobooks with chapters, cover art and tags. It has a macOS app and a command-line interface.
+- **[mucke_baby](https://github.com/DanielMuellerIR/mucke_baby)** plays internet radio on macOS and Linux. It has seven visual themes that react to the music. You can buffer MP3 and AAC-ADTS streams to pause live radio and pick up where you left off. The app can export individual songs from recordings as M4A files.
+- **[baby_mucke](https://github.com/DanielMuellerIR/baby_mucke)** plays internet radio in the background on iPhone and supports lock-screen controls. You can look up songs from the listening history in Apple Music or Spotify.
+- **[hoerbuchkloeppler](https://github.com/DanielMuellerIR/hoerbuchkloeppler)** turns audio files into an `.m4b` audiobook with chapters, cover art and metadata. In the macOS app, you can rearrange or split chapters and save your work as a project. The command-line tool can process saved projects.
 
 ## Games and graphics
 
 - **[steinregen](https://github.com/DanielMuellerIR/steinregen)** is a falling-block puzzle for macOS and iPhone with six game modes and a black-metal aesthetic. It includes 13 instrumental metal tracks for background music.
 - **[exploids](https://github.com/DanielMuellerIR/exploids)** is an Asteroids-style vector shooter for macOS and iOS, with three modes on Mac and two on iOS, nine power-ups and two bosses. On Mac, replays can be exported as GIFs without opening the app.
 - **[FraktalLab](https://github.com/DanielMuellerIR/FraktalLab)** runs in the browser. It combines WebGL fractals, demoscene effects, voxel terrain and MOD/SID audio in a grid of panels.
-- **[Scientia](https://github.com/DanielMuellerIR/ScientiaPotentia)** is a browser quiz with over 50,000 questions across eight subject areas. It includes interactive visualizations and spaced repetition. Learning progress stays in the browser; no account is required.
+- **[Scientia](https://github.com/DanielMuellerIR/ScientiaPotentia)** is a browser quiz with over 53,000 questions across eight subject areas. It has an interactive world map for geography and dedicated views for astronomy and anatomy. The browser keeps your progress and schedules questions for review.
 
 ## Command-line and developer tools
 
-- **[gitmaster_flash](https://github.com/DanielMuellerIR/gitmaster_flash)** shows the Git repositories below a directory in a terminal interface for macOS and Linux. Inspect changes, branches, worktrees and stashes; apply, pop or delete stashes after preview and confirmation. Its Python core uses only the standard library.
+- **[gitmaster_flash](https://github.com/DanielMuellerIR/gitmaster_flash)** shows which Git repositories below a directory have local changes or differ from their remotes. From the terminal you can inspect diffs, branches, worktrees and stashes and see which commits and files a GitHub push will publish. Runs with Python and Git on macOS and Linux.
 - **[poormans_text](https://github.com/DanielMuellerIR/poormans_text)** converts documents, spreadsheets, presentations, PDFs, images, e-books, email and notebooks to Markdown. The desktop app and CLI are available for macOS and Linux. Reusable masks extract invoice and delivery note fields from PDFs to JSON. [Downloads for both platforms](https://github.com/DanielMuellerIR/poormans_text/releases/latest).
 - **[ncpin](https://github.com/DanielMuellerIR/ncpin)** sets Nextcloud virtual files to stay local or remain online-only on macOS. It provides a command-line tool, Finder droplets and Quick Actions, including support for Nextcloud Desktop 34 and later.
 - **[firefox-tabs-save-and-restore](https://github.com/DanielMuellerIR/firefox-tabs-save-and-restore)** provides `fftabs` for saving, restoring and managing Firefox tabs on macOS. It has a command-line interface and a native app, without additional dependencies.
@@ -47,19 +47,17 @@ My website: [dm0.de](https://dm0.de)
 
 ## Linux apps and tools
 
-These projects also run on Linux. The list distinguishes desktop apps from
-command-line tools; a Linux version does not imply the macOS interface is available.
+These projects are available on Linux as desktop apps or command-line tools.
 
 - **[Doppeldecker](https://github.com/DanielMuellerIR/Doppeldecker)** has a desktop app and command-line interface, with DEB and AppImage packages for x86_64.
-- **[mucke_baby](https://github.com/DanielMuellerIR/mucke_baby)** has a native Qt 6 desktop app for x86-64, with seven themes, listening history, optional recording, M4A song export and MPRIS media controls. An optional buffer lets you pause and resume live MP3 and AAC-ADTS streams. A TAR.GZ installer is available. Qt and libVLC 3 come from system packages.
+- **[mucke_baby](https://github.com/DanielMuellerIR/mucke_baby)** has a Qt desktop app for x86-64 with desktop media controls (MPRIS). The TAR.GZ archive includes an installer. Qt, libVLC 3 and FFmpeg come from system packages.
 - **[tag_explosion](https://github.com/DanielMuellerIR/tag_explosion)** has a Rust/Tauri desktop app and CLI sharing the Swift file-processing core. Its Linux guide covers installation and updates.
 - **[md-clip](https://github.com/DanielMuellerIR/md-clip)** converts clipboard content to Markdown from the command line, with X11 and Wayland support.
 - **[savage_modplayer](https://github.com/DanielMuellerIR/savage_modplayer)** has a Qt 6 desktop app with tracker, note rain, collections and exports, plus a separate CLI. Signed updates are integrated from 1.6.58.
 - **[vicious-sidplayer](https://github.com/DanielMuellerIR/vicious-sidplayer)** has a Qt desktop app and CLI player with ALSA, MPRIS and WAV export. The app also offers listening queues, piano and register views, and signed updates.
 - **[gitmaster_flash](https://github.com/DanielMuellerIR/gitmaster_flash)** runs with Python, Git and curses. Its Linux installer supports Bash, Fish and Zsh; app shortcuts use local executable launchers.
 - **[claude-video](https://github.com/DanielMuellerIR/claude-video)** supports frame extraction and transcription on Linux. Video-frame text recognition remains macOS-only.
-
 - **[favenio](https://github.com/DanielMuellerIR/favenio)** has Rust/GTK search and quick-search windows with signed packages; desktop integration has been tested on X11 and Wayland.
-- **[stille_post](https://github.com/DanielMuellerIR/stille_post)** has a dictation app with a signed update channel. Tests used artificial audio sources; physical-device acceptance and extended daily use are still pending.
+- **[stille_post](https://github.com/DanielMuellerIR/stille_post)** has a dictation app with signed updates. The documented recording tests used virtual microphones. Tests with physical microphones and over several days of use are still pending.
 
-Fastra’s README describes the scope and current limits of its Linux development build.
+Fastra's Linux app is in development. Its packages include text and Markdown editing and previewed search across tabs, folders and projects.
